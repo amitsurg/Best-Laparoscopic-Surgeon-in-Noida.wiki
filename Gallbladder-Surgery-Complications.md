@@ -3,7 +3,7 @@ Gallbladder Surgery is most common abdominal surgery. It is called as Laparoscop
 **Bleeding**
 It occur due to injury to blood vessels. Whenever there is bleeding intra-operatively dont be panic. Introduce a gauze piece inside the abdomen.Applying pressure at the bleeding site by gauze piece is first step. Small venous injury stops after packing only. Field should be cleared and after proper visualization bleeding point should be identified and either cauterized or clipped should be applied. Immediately convert to open surgery if bleeding is not controlled laparoscopically.
 
-# Bile duct Injury
+**Bile duct Injury**
 The bile duct injury incidence has been decreased after the learning curve of laparoscopic surgery. It occur when there is dense adhesions at gallbladder fossa. It should be converted to open surgery in such difficult cases. Dissection should be done close to the gallbladder. Convert to open whenever intraop there is doubt of bile duct injury. If it cannot be managed then put a drain and patient should be referred to higher centre
 
 **Injury to Bowel**
